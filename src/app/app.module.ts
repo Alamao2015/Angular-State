@@ -18,6 +18,7 @@ import { ProductCardComponent } from './components/product-card/product-card.com
 import { ProductDetailsComponent } from './components/product-details/product-details.component';
 import { NgxsModule } from '@ngxs/store';
 import { HomeState } from './state-ngxs/state/home.state';
+import { ProductState } from './state-ngxs/state/product.state';
 import { NgxsLoggerPluginModule } from '@ngxs/logger-plugin';
 
 @NgModule({
@@ -40,7 +41,7 @@ import { NgxsLoggerPluginModule } from '@ngxs/logger-plugin';
     AppRoutingModule,
     FormsModule,
 
-    NgxsModule.forRoot([HomeState]),
+    NgxsModule.forRoot([HomeState, ProductState]),
     NgxsLoggerPluginModule.forRoot()
   ],
   providers: [],
