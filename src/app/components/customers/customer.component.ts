@@ -61,15 +61,18 @@ export class CustomerComponent implements OnInit {
     this.customerForm = this.fb.group({
       firstName: ['', [Validators.required, Validators.minLength(3)]],
       lastName: ['', [Validators.required, Validators.maxLength(50)]],
-      emailGroup: this.fb.group({
-        email: ['', [Validators.required, Validators.email]],
-        confirmEmail: ['', Validators.required],
-      }, { validators: emailMatcher }),
+      emailGroup: this.fb.group(
+        {
+          email: ['', [Validators.required, Validators.email]],
+          confirmEmail: ['', Validators.required],
+        },
+        { validators: emailMatcher },
+      ),
       phone: '',
       notification: 'email',
       rating: [null, ratingRange(1, 5)],
-      
-      sendCatalog: false,// Setting this to flow to only simple Reactive form.
+      country:['',Validators.required],
+      sendCatalog: false, // Setting this to flow to only simple Reactive form.
       // addresses: this.fb.array([this.buildAddress()])
     });
 
