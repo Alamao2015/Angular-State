@@ -9,11 +9,13 @@ import { ProductNewComponent } from './components/product-new/product-new.compon
 import { LoginComponent } from './components/login/login.component';
 import { SignupComponent } from './components/about/signup/signup.component';
 import { ProductDetailsComponent } from './components/product-details/product-details.component';
+import { CustomerComponent } from './components/customers/customer.component';
 
 const routes: Routes = [
   { path: '', component: HomeComponent },
   { path:'new', component: ProductNewComponent },
   { path:'about', component: AboutComponent },
+    { path:'customer', component: CustomerComponent  },
   { path:'products', component: ProductsComponent},
   {path:'products/:id', component: ProductDetailsComponent},
   {path: 'login', component: LoginComponent},
